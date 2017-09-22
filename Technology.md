@@ -1,0 +1,1 @@
+Technology is a boon to humans. We would have been living like animals if technology was not there. From burning matchsticks to lighters, from walking miles to enjoying flights, from sending post card to using watsapp, from  watching TV for news to switching to [Government Schemes Updates](www.sarkarijankari.in) from google, everything is because of technology.
